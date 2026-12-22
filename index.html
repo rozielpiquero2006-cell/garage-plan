@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Garage Plan 3D</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main>
+    <aside>
+      <h1>Garage Plan</h1>
+      <p class="hint">Add a piece, then drag it in the scene.</p>
+      <button class="tool" data-type="wall">Wall</button>
+      <button class="tool" data-type="curvedWall">Curved wall</button>
+      <button class="tool" data-type="pillar">Round pillar</button>
+      <button class="tool" data-type="bay">Parking bay</button>
+      <button class="tool" data-type="ramp">Ramp</button>
+      <button class="tool" data-type="spiralRamp">Spiral ramp</button>
+      <button class="tool" data-type="car">Car</button>
+      <button class="tool" data-type="arrow">Lane arrow</button>
+      <div class="spacer"></div>
+      <button id="sample">Load sample</button>
+      <button id="undo" disabled>Undo (Ctrl+Z)</button>
+      <button id="clear">Clear all</button>
+    </aside>
+
+    <section class="stage">
+      <canvas id="gl" aria-label="3D garage editor"></canvas>
+      <p class="hint corner">Drag objects to move · drag empty space to orbit · right-drag to pan · scroll to zoom</p>
+    </section>
+
+    <aside id="panel"></aside>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

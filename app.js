@@ -441,7 +441,6 @@ function loadSample(recordUndo) {
   }
 
   [[14.8, 3], [14.8, 21], [25, 3], [25, 21]].forEach(p => addSampleObject('pillar', p[0], p[1]));
-  addSampleObject('ramp', 31, 12, 90, undefined, { sx: 10, sy: 5 });
   addSampleObject('car', 31, 12, 180, '#2f6fb5');
   [5, 17].forEach(x => addSampleObject('arrow', x, 12, 90));
 
